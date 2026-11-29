@@ -6,7 +6,7 @@
   <link href="http://zhiwenhu471.github.io/atom.xml" rel="self"/>
   
   <link href="http://zhiwenhu471.github.io/"/>
-  <updated>2026-05-12T17:03:23.080Z</updated>
+  <updated>2026-11-29T17:50:24.343Z</updated>
   <id>http://zhiwenhu471.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>再回首</title>
+    <link href="http://zhiwenhu471.github.io/2026/11/30/2026-11-30-chong-xin-kai-shi-yong-qi-lai/"/>
+    <id>http://zhiwenhu471.github.io/2026/11/30/2026-11-30-chong-xin-kai-shi-yong-qi-lai/</id>
+    <published>2026-11-29T16:00:00.000Z</published>
+    <updated>2026-11-29T17:50:24.343Z</updated>
+    
+    <content type="html"><![CDATA[<p>搁置了好久的博客，想要重新写起来，以后就只专注于<em>gitpages</em>这一个平台了，不得不说现在的<em>agents</em>是真的强，当初困扰我几个晚上都没能解决的问题，现在只需要给它提供一个指令，就圆满解决了。</p><p>同时，今晚是我在血液科的最后一个夜班，平安无事，甚好。</p>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;p&gt;搁置了好久的博客，想要重新写起来，以后就只专注于&lt;em&gt;git
+pages&lt;/em&gt;这一个平台了，不得不说现在的&lt;em&gt;agents&lt;/em&gt;是真的强，当初困扰我几个晚上都没能解决的问题，现在只需要给它提供一个指令，就圆满解决了。&lt;/p&gt;
+&lt;p&gt;同时，今晚是我在血液科的</summary>
+      
+    
+    
+    
+    <category term="计算机" scheme="http://zhiwenhu471.github.io/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA/"/>
+    
+    
+    <category term="编程" scheme="http://zhiwenhu471.github.io/tags/%E7%BC%96%E7%A8%8B/"/>
+    
+  </entry>
   
   <entry>
     <title>卓别林-当我真正开始爱自己</title>
@@ -477,31 +503,6 @@
     
     
     <category term="杂谈" scheme="http://zhiwenhu471.github.io/tags/%E6%9D%82%E8%B0%88/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>2026 寒假（其五）</title>
-    <link href="http://zhiwenhu471.github.io/2026/02/14/2026-02-14-holiday-05/"/>
-    <id>http://zhiwenhu471.github.io/2026/02/14/2026-02-14-holiday-05/</id>
-    <published>2026-02-14T14:46:00.000Z</published>
-    <updated>2026-02-14T14:53:03.696Z</updated>
-    
-    <content type="html"><![CDATA[<p>今天继续学习<code>Typst</code>，越来越觉得它用起来很顺手，简洁，等掌握了这个再学习<code>Latex</code> 吧，反正技多不压身。</p><p>没想到姐夫家还有滑板，今天在那一堆杂货里把它翻了出来，得亏在学校练习了一下，现在踩上去就可以流畅地往前滑，甚至比之前熟练，果然这种技术性的东西，一旦学会了就不会忘记的，身体的惯性，永久的记忆。</p><p>吃了好吃的红烧虾，牛肉，酸菜，感觉很幸福。</p>]]></content>
-    
-    
-      
-      
-    <summary type="html">&lt;p&gt;今天继续学习
-&lt;code&gt;Typst&lt;/code&gt;，越来越觉得它用起来很顺手，简洁，等掌握了这个再学习
-&lt;code&gt;Latex&lt;/code&gt; 吧，反正技多不压身。&lt;/p&gt;
-&lt;p&gt;没想到姐夫家还有滑板，今天在那一堆杂货里把它翻了出来，得亏在学校练习了一下，现在踩上去就可</summary>
-      
-    
-    
-    
-    
-    <category term="2026 寒假" scheme="http://zhiwenhu471.github.io/tags/2026-%E5%AF%92%E5%81%87/"/>
     
   </entry>
   
