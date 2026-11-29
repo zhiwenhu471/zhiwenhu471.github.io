@@ -225,7 +225,7 @@ body {
   background: var(--body-bg-color);
   box-sizing: border-box;
   color: var(--text-color);
-  font-family: Noto Sans SC, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: SimSun, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 1em;
   line-height: 2;
   min-height: 100%;
@@ -238,7 +238,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: Noto Sans SC, Noto Sans SC, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: SimSun, SimSun, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-weight: bold;
   line-height: 1.5;
   margin: 30px 0 15px;
@@ -1342,7 +1342,7 @@ pre code {
   color: var(--brand-hover-color);
 }
 .site-title {
-  font-family: Noto Sans SC, Noto Sans SC, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: SimSun, SimSun, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 1.375em;
   font-weight: normal;
   line-height: 1.5;
@@ -1519,7 +1519,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #017eff;
+    background: #fff;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2171,7 +2171,7 @@ pre code {
   width: 4px;
 }
 .post-body {
-  font-family: Noto Sans SC, Noto Sans SC, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: SimSun, SimSun, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   overflow-wrap: break-word;
 }
 @media (min-width: 1200px) {
@@ -2376,7 +2376,7 @@ pre code {
 }
 .posts-expand .post-meta-container {
   color: #999;
-  font-family: Noto Sans SC, Noto Sans SC, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: SimSun, SimSun, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 0.75em;
   margin-top: 3px;
 }
@@ -3208,18 +3208,19 @@ header.header {
     padding: 10px 12px;
   }
 }
-@font-face {
-  font-family: "Noto Sans SC";
-  src: url("/fonts/NotoSansSC.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-}
 body {
-  font-family: "Noto Sans SC", sans-serif;
+  font-family: SimSun, "宋体", serif;
 }
-.post-body {
-  font-family: "Noto Sans SC", sans-serif;
+.site-title,
+.post-title,
+.post-body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: SimSun, "宋体", serif;
 }
 .text-center {
   text-align: center;
