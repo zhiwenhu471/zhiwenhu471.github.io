@@ -6,7 +6,7 @@
   <link href="http://zhiwenhu471.github.io/atom.xml" rel="self"/>
   
   <link href="http://zhiwenhu471.github.io/"/>
-  <updated>2026-12-01T13:11:16.232Z</updated>
+  <updated>2026-12-01T13:13:57.700Z</updated>
   <id>http://zhiwenhu471.github.io/</id>
   
   <author>
@@ -21,7 +21,7 @@
     <link href="http://zhiwenhu471.github.io/2026/12/01/2026-12-01-xiao-ye/"/>
     <id>http://zhiwenhu471.github.io/2026/12/01/2026-12-01-xiao-ye/</id>
     <published>2026-11-30T16:00:00.000Z</published>
-    <updated>2026-12-01T13:11:16.232Z</updated>
+    <updated>2026-12-01T13:13:57.700Z</updated>
     
     <content type="html"><![CDATA[<p>最近S2的异色返场，加上异色骰子可以定制表情，我将疯狂刷哭哭脸，小夜，菊花梨，恶魔叮，小独角兽，我来了。</p><p>目前我有3个黑白，小独角兽，帕尔，以及小稻草人，个个都很好看，说来很巧的是，女朋友的黑白有2个都是和我一样的，虽然比我少一个，但是我们这种不氪金的玩家，出一个就是赚一个，不必把这个作为追求。</p><p>洛克王国的世界好大，好美，我好想住在一个那样的世界，当一个小魔法师。</p>]]></content>
     
@@ -35,6 +35,29 @@
     
     
     <category term="洛克王国" scheme="http://zhiwenhu471.github.io/categories/%E6%B4%9B%E5%85%8B%E7%8E%8B%E5%9B%BD/"/>
+    
+    
+  </entry>
+  
+  <entry>
+    <title>心内科第一天</title>
+    <link href="http://zhiwenhu471.github.io/2026/12/01/2026-12-01-xin-nei-ke-di-yi-tian/"/>
+    <id>http://zhiwenhu471.github.io/2026/12/01/2026-12-01-xin-nei-ke-di-yi-tian/</id>
+    <published>2026-11-30T16:00:00.000Z</published>
+    <updated>2026-12-03T15:24:22.749Z</updated>
+    
+    <content type="html"><![CDATA[<p>许久许久没有这样写日记了，不知道写点什么好。记得上中学的时候，日记里面无非就是一些抒情，理想，以及对未来的憧憬。现在我长大了，走到了未来，可是现在的生活，也并没有让我很开心。</p><p>起初是因为一腔热血，走上了学医的道路，可是在成为一个好医生之前，有这么长的路要走。而且就算以后当了医生，现在的医疗环境，压力还是很大。怎么当初的自己从来没有想过压力这回事呢，是觉得以自己的努力，任何困难都可以解决，也许是这么想的吧，反正我现在不怎么想了，只是觉得压力很大的话，我就不能好好享受生活。</p><p>要是能像现在这样，下班回来，看看动漫，和女朋友打打电话，玩玩游戏，倒也挺幸福的，要是以后在一起住，难以想象会有多么幸福。我们是2023年11月再次相遇，至今已经3年多了，虽然吵架在所难免，可是最后还是化解了，有时候我退一步，有时候她退一步，爱情就是这样吧，两个人总得有一个人让步，不然感情不能持久一个月争取见一次面，我不怕坐车，所以我可以尽量多回去。当然消费会有点高，每次回去都得花一笔钱，可是正好现在有工资，每个月省下来一点，还是足够的。有这么好的女朋友，我很幸福，得用心珍惜才行。</p>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;p&gt;许久许久没有这样写日记了，不知道写点什么好。记得上中学的时候，日记里面无非就是一些抒情，理想，以及对未来的憧憬。现在我长大了，走到了未来，可是现在的生活，也并没有让我很开心。&lt;/p&gt;
+&lt;p&gt;起初是因为一腔热血，走上了学医的道路，可是在成为一个好医生之前，有这么长的路要走。</summary>
+      
+    
+    
+    
+    <category term="规培" scheme="http://zhiwenhu471.github.io/categories/%E8%A7%84%E5%9F%B9/"/>
     
     
   </entry>
@@ -477,32 +500,6 @@ pages&lt;/em&gt;这一个平台了，不得不说现在的&lt;em&gt;agents&lt;/e
     
     
     <category term="杂谈" scheme="http://zhiwenhu471.github.io/tags/%E6%9D%82%E8%B0%88/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>2026 寒假（其六）</title>
-    <link href="http://zhiwenhu471.github.io/2026/02/19/2026-02-19-holiday-06/"/>
-    <id>http://zhiwenhu471.github.io/2026/02/19/2026-02-19-holiday-06/</id>
-    <published>2026-02-19T15:03:00.000Z</published>
-    <updated>2026-02-19T15:16:35.244Z</updated>
-    
-    <content type="html"><![CDATA[<p><code>Typst</code>的学习仍在继续，虽然时间不长，每天只有十来分钟，但是我感受到了收获知识的喜悦。</p><p>学习笔记我都会及时上传到 <code>GitHub</code>上面，以待需要者共享。</p>]]></content>
-    
-    
-      
-      
-    <summary type="html">&lt;p&gt;&lt;code&gt;Typst&lt;/code&gt;
-的学习仍在继续，虽然时间不长，每天只有十来分钟，但是我感受到了收获知识的喜悦。&lt;/p&gt;
-&lt;p&gt;学习笔记我都会及时上传到 &lt;code&gt;GitHub&lt;/code&gt;
-上面，以待需要者共享。&lt;/p&gt;
-</summary>
-      
-    
-    
-    
-    
-    <category term="2026 寒假" scheme="http://zhiwenhu471.github.io/tags/2026-%E5%AF%92%E5%81%87/"/>
     
   </entry>
   
