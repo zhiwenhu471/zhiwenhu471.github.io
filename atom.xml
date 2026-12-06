@@ -6,7 +6,7 @@
   <link href="http://zhiwenhu471.github.io/atom.xml" rel="self"/>
   
   <link href="http://zhiwenhu471.github.io/"/>
-  <updated>2026-12-06T09:51:31.484Z</updated>
+  <updated>2026-12-06T12:17:31.496Z</updated>
   <id>http://zhiwenhu471.github.io/</id>
   
   <author>
@@ -15,6 +15,30 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>学而时习之</title>
+    <link href="http://zhiwenhu471.github.io/2026/12/06/2026-12-06-xue-er-shi-xi-zhi/"/>
+    <id>http://zhiwenhu471.github.io/2026/12/06/2026-12-06-xue-er-shi-xi-zhi/</id>
+    <published>2026-12-05T16:00:00.000Z</published>
+    <updated>2026-12-06T12:17:31.496Z</updated>
+    
+    <content type="html"><![CDATA[<p>孔子说过<a href="#fn1" class="footnote-ref" id="fnref1"role="doc-noteref"><sup>1</sup></a>，<em>“学而时习之，不亦说乎？”</em>。</p><section id="footnotes" class="footnotes footnotes-end-of-document"role="doc-endnotes"><hr /><ol><li id="fn1"><p>hello, my friends. You need to study now. Are youhappy?<a href="#fnref1" class="footnote-back"role="doc-backlink">↩︎</a></p></li></ol></section>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;p&gt;孔子说过&lt;a href=&quot;#fn1&quot; class=&quot;footnote-ref&quot; id=&quot;fnref1&quot;
+role=&quot;doc-noteref&quot;&gt;&lt;sup&gt;1&lt;/sup&gt;&lt;/a&gt;，&lt;em&gt;“学而时习之，不亦说乎？”&lt;/em&gt;。&lt;/p&gt;
+&lt;section id=&quot;footno</summary>
+      
+    
+    
+    
+    <category term="阅读" scheme="http://zhiwenhu471.github.io/categories/%E9%98%85%E8%AF%BB/"/>
+    
+    
+  </entry>
   
   <entry>
     <title>吹风</title>
@@ -34,31 +58,6 @@
     
     
     <category term="杂谈" scheme="http://zhiwenhu471.github.io/categories/%E6%9D%82%E8%B0%88/"/>
-    
-    
-  </entry>
-  
-  <entry>
-    <title>学而时习之</title>
-    <link href="http://zhiwenhu471.github.io/2026/12/06/2026-12-06-xue-er-shi-xi-zhi/"/>
-    <id>http://zhiwenhu471.github.io/2026/12/06/2026-12-06-xue-er-shi-xi-zhi/</id>
-    <published>2026-12-05T16:00:00.000Z</published>
-    <updated>2026-12-06T12:10:27.960Z</updated>
-    
-    <content type="html"><![CDATA[<p>孔子说过<a href="#fn1" class="footnote-ref" id="fnref1"role="doc-noteref"><sup>1</sup></a>，<br />子曰：<q>学而时习之，不亦说乎？</q>。<br />子曾曰，<code>学而时习之，不亦悦乎？</code>。<br />子曰，<mark>学而时习之，不亦乐乎？</mark>。<br />子曰，<em>“学而时习之，不亦说乎？”</em>。</p><section id="footnotes" class="footnotes footnotes-end-of-document"role="doc-endnotes"><hr /><ol><li id="fn1"><p>hello, my friends.<a href="#fnref1"class="footnote-back" role="doc-backlink">↩︎</a></p></li></ol></section>]]></content>
-    
-    
-      
-      
-    <summary type="html">&lt;p&gt;孔子说过&lt;a href=&quot;#fn1&quot; class=&quot;footnote-ref&quot; id=&quot;fnref1&quot;
-role=&quot;doc-noteref&quot;&gt;&lt;sup&gt;1&lt;/sup&gt;&lt;/a&gt;，&lt;br /&gt;
-子曰：&lt;q&gt;学而时习之，不亦说乎？&lt;/q&gt;。&lt;br /&gt;
-子曾曰，&lt;code&gt;</summary>
-      
-    
-    
-    
-    <category term="阅读" scheme="http://zhiwenhu471.github.io/categories/%E9%98%85%E8%AF%BB/"/>
     
     
   </entry>
