@@ -225,7 +225,7 @@ body {
   background: var(--body-bg-color);
   box-sizing: border-box;
   color: var(--text-color);
-  font-family: LXGW WenKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: FandolKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 1em;
   line-height: 2;
   min-height: 100%;
@@ -238,7 +238,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: LXGW WenKai, LXGW WenKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: FandolKai, FandolKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-weight: bold;
   line-height: 1.5;
   margin: 30px 0 15px;
@@ -1342,7 +1342,7 @@ pre code {
   color: var(--brand-hover-color);
 }
 .site-title {
-  font-family: LXGW WenKai, LXGW WenKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: FandolKai, FandolKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 1.375em;
   font-weight: normal;
   line-height: 1.5;
@@ -1519,7 +1519,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #3995ff;
+    background: #c9ff96;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2181,7 +2181,7 @@ pre code {
   width: 4px;
 }
 .post-body {
-  font-family: LXGW WenKai, LXGW WenKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: FandolKai, FandolKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   overflow-wrap: break-word;
 }
 @media (min-width: 1200px) {
@@ -2386,7 +2386,7 @@ pre code {
 }
 .posts-expand .post-meta-container {
   color: #999;
-  font-family: LXGW WenKai, LXGW WenKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-family: FandolKai, FandolKai, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   font-size: 0.75em;
   margin-top: 3px;
 }
@@ -3219,14 +3219,14 @@ header.header {
   }
 }
 @font-face {
-  font-family: "LXGW WenKai";
-  src: url("/fonts/LXGWWenKai-Regular.ttf") format("truetype");
+  font-family: "FandolKai";
+  src: url("/fonts/FandolKai-Regular.otf") format("opentype");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 body {
-  font-family: "LXGW WenKai", "KaiTi", "楷体", STKaiti, serif;
+  font-family: "FandolKai", "KaiTi", "楷体", STKaiti, serif;
   font-weight: normal;
 }
 .site-title,
@@ -3238,7 +3238,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "LXGW WenKai", "KaiTi", "楷体", STKaiti, serif;
+  font-family: "FandolKai", "KaiTi", "楷体", STKaiti, serif;
   font-weight: normal;
 }
 .text-center {
